@@ -1,0 +1,210 @@
+.agent-form {
+  max-width: 600px;
+  margin: 2rem auto;
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  border: 1px solid var(--grey-300);
+  border-radius: 8px;
+  background-color: var(--grey-100);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.form-section {
+  padding: 1.5rem;
+  border: 1px solid var(--grey-300);
+  border-radius: 6px;
+  background-color: var(--grey-50);
+}
+
+.form-section h3 {
+  margin-top: 0;
+  margin-bottom: 1rem;
+  font-family: var(--font-primary);
+  font-weight: 600;
+  color: var(--grey-900);
+  font-size: 1.1rem;
+}
+
+.agent-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  font-weight: 500;
+  margin-bottom: 1rem;
+}
+
+.agent-form input,
+.agent-form select,
+.agent-form textarea {
+  padding: 0.75rem;
+  border: 1px solid var(--grey-300);
+  border-radius: 4px;
+  background-color: var(--grey-50);
+  color: var(--grey-900);
+  font-size: 1rem;
+  font-family: var(--font-primary);
+}
+
+.agent-form input:focus,
+.agent-form select:focus,
+.agent-form textarea:focus {
+  outline: none;
+  border-color: var(--grey-600);
+  background-color: var(--grey-100);
+}
+
+.agent-form textarea {
+  resize: vertical;
+  min-height: 60px;
+}
+
+.chains-selection {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.chains-checkboxes {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 0.5rem;
+  padding: 0.75rem;
+  border: 1px solid var(--grey-300);
+  border-radius: 4px;
+  background-color: var(--grey-50);
+}
+
+.chain-checkbox {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.9rem;
+  font-family: var(--font-primary);
+  color: var(--grey-900);
+  cursor: pointer;
+}
+
+.chain-checkbox input[type="checkbox"] {
+  cursor: pointer;
+  width: auto;
+}
+
+.agent-form button {
+  margin-top: 1rem;
+  padding: 0.75rem 1.5rem;
+  border: 1px solid var(--grey-900);
+  border-radius: 4px;
+  background-color: var(--grey-900);
+  color: var(--grey-50);
+  font-size: 1rem;
+  font-family: var(--font-primary);
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.agent-form button:hover:not(:disabled) {
+  background-color: var(--grey-800);
+  border-color: var(--grey-800);
+}
+
+.agent-form button:disabled {
+  background-color: var(--grey-400);
+  border-color: var(--grey-400);
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.agent-connected {
+  max-width: 600px;
+  margin: 2rem auto;
+  padding: 2rem;
+  text-align: center;
+  border: 1px solid var(--grey-300);
+  border-radius: 8px;
+  background-color: var(--grey-100);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.success-message {
+  padding: 1rem;
+  margin-bottom: 1rem;
+  background-color: var(--grey-100);
+  border: 1px solid var(--grey-600);
+  border-radius: 4px;
+  color: var(--grey-900);
+  font-family: var(--font-primary);
+  font-weight: 600;
+}
+
+.error-message {
+  padding: 1rem;
+  margin-bottom: 1rem;
+  background-color: var(--grey-100);
+  border: 1px solid var(--grey-600);
+  border-radius: 4px;
+  color: var(--grey-900);
+  font-family: var(--font-primary);
+  font-weight: 500;
+}
+
+.agent-info {
+  margin: 1.5rem 0;
+  padding: 1rem;
+  background-color: var(--grey-50);
+  border: 1px solid var(--grey-300);
+  border-radius: 4px;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.info-section {
+  padding: 1rem;
+  border: 1px solid var(--grey-300);
+  border-radius: 4px;
+  background-color: var(--grey-100);
+}
+
+.info-section h4 {
+  margin-top: 0;
+  margin-bottom: 0.75rem;
+  font-family: var(--font-primary);
+  font-weight: 600;
+  color: var(--grey-900);
+  font-size: 1rem;
+}
+
+.agent-info p {
+  margin: 0.5rem 0;
+  font-family: var(--font-primary);
+  color: var(--grey-900);
+}
+
+.agent-info strong {
+  font-family: var(--font-primary);
+  font-weight: 600;
+  color: var(--grey-900);
+}
+
+.disconnect-button {
+  padding: 0.75rem 1.5rem;
+  border: 1px solid var(--grey-600);
+  border-radius: 4px;
+  background-color: var(--grey-600);
+  color: var(--grey-50);
+  font-size: 1rem;
+  font-family: var(--font-primary);
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.disconnect-button:hover {
+  background-color: var(--grey-700);
+  border-color: var(--grey-700);
+}
+
